@@ -9,9 +9,17 @@ agreements for building live in [CLAUDE.md](./CLAUDE.md).
 
 ## Status
 
-Phase 0 (Foundation): repository scaffold, full migration set (schema,
-governance, realtime broadcast), Google sign-in via Supabase Auth, the commons
-page, and the node seed script.
+Phase 1 (The walking skeleton): everything from Phase 0, plus the world page —
+a React Three Fiber scene with ground plane and gradient skyboxes, avatars via
+Realtime presence with interpolated movement broadcast, and a chat panel wired
+to the creator agent (tools 1–6: query_world, create_object, create_objects,
+update_object, remove_object, set_skybox). Claude's mutations broadcast live
+to every visitor through `realtime.broadcast_changes`, and the narration feed
+renders `world_events` as they happen.
+
+Set `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL_BUILDER` in the environment to
+give the node its creator agent; without them the world is walkable but the
+chat panel reports the missing configuration.
 
 ## Stack
 

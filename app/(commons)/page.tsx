@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 import { listVisibleWorlds } from "@/lib/world";
 import { BeginWorld } from "@/components/commons/BeginWorld";
@@ -78,11 +79,13 @@ export default async function CommonsPage({
           <ul className="world-grid">
             {worlds.map((world) => (
               <li key={world.id}>
-                <article className="world-card">
-                  <h3>{world.name}</h3>
-                  {world.description ? <p>{world.description}</p> : null}
-                  <span className="slug">/{world.slug}</span>
-                </article>
+                <Link href={`/w/${world.slug}`}>
+                  <article className="world-card">
+                    <h3>{world.name}</h3>
+                    {world.description ? <p>{world.description}</p> : null}
+                    <span className="slug">/w/{world.slug}</span>
+                  </article>
+                </Link>
               </li>
             ))}
           </ul>

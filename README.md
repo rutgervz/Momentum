@@ -13,14 +13,13 @@ Phase 1 (the walking skeleton): the world page with the React Three Fiber
 scene, presence avatars, movement over SyncTransport, the creator agent (tools
 1 through 6) with streaming chat, and the live narration feed — on top of the
 Phase 0 foundation (scaffold, migrations, Google sign-in, commons, seed).
-governance, realtime broadcast), Google sign-in via Supabase Auth, the commons
-page, and the node seed script.
 
 ## Stack
 
 Next.js (App Router, TypeScript) on Vercel. Supabase: Postgres with `pgvector`
-and `ltree`, Auth (Google), Realtime, Storage. React Three Fiber arrives in
-Phase 1. Anthropic API for the creator agent and souls, model IDs from env only.
+and `ltree`, Auth (Google), Realtime, Storage. React Three Fiber + drei for the
+world viewer. Anthropic API for the creator agent and souls, model IDs from env
+only.
 
 ## Setup
 

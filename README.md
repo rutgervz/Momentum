@@ -9,7 +9,10 @@ agreements for building live in [CLAUDE.md](./CLAUDE.md).
 
 ## Status
 
-Phase 0 (Foundation): repository scaffold, full migration set (schema,
+Phase 1 (the walking skeleton): the world page with the React Three Fiber
+scene, presence avatars, movement over SyncTransport, the creator agent (tools
+1 through 6) with streaming chat, and the live narration feed — on top of the
+Phase 0 foundation (scaffold, migrations, Google sign-in, commons, seed).
 governance, realtime broadcast), Google sign-in via Supabase Auth, the commons
 page, and the node seed script.
 
